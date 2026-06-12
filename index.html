@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GZ Cyber Stage Archive</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="scanline"></div>
+  <div class="orb orb-pink"></div>
+  <div class="orb orb-blue"></div>
+
+  <nav class="topbar">
+    <div class="brand">GZ_ARCHIVE</div>
+    <div class="navlinks">
+      <a href="#stage1">Stage 01</a>
+      <a href="#stage2">Stage 02</a>
+      <a href="#stage3">Stage 03</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-panel">
+      <p class="eyebrow">PRIVATE DATABASE / EMOTION SYSTEM</p>
+      <h1>万格芝阶段档案</h1>
+      <p class="subtitle">三段式情感数据库：甜蜜、女大、烟熏。点击 View More 打开每个阶段的人物档案。</p>
+      <div class="hero-meta">
+        <span>STATUS: ONLINE</span>
+        <span>PHASES: 03</span>
+        <span>VIEW MODE: CYBER</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="timeline">
+    <article class="stage-card" id="stage1" data-stage="stage1">
+      <div class="number">01</div>
+      <div class="photo-frame"><img src="images/stage1.jpg" alt="第一阶段照片"></div>
+      <section class="info-box">
+        <span class="tag">STAGE 01 / SWEET SIGNAL</span>
+        <h2>名：万格芝</h2>
+        <p class="nickname">外号：15</p>
+        <div class="chips"><span>叶伯凯</span><span>吴霄汉</span><span>蔡帅杰</span><span>杨家翔</span></div>
+        <button class="view-btn">View More <b>↗</b></button>
+        <p class="quote">我的真心送给每一个人。</p>
+      </section>
+    </article>
+
+    <article class="stage-card reverse" id="stage2" data-stage="stage2">
+      <div class="number">02</div>
+      <div class="photo-frame"><img src="images/stage2.jpg" alt="第二阶段照片"></div>
+      <section class="info-box">
+        <span class="tag">STAGE 02 / COLLEGE MODE</span>
+        <h2>名：格芝</h2>
+        <p class="nickname">外号：女大</p>
+        <div class="chips"><span>cold</span><span>simp</span><span>厦门</span><span>抖音</span><span>田家齐</span></div>
+        <button class="view-btn">View More <b>↗</b></button>
+        <p class="quote">不过游戏。</p>
+      </section>
+    </article>
+
+    <article class="stage-card" id="stage3" data-stage="stage3">
+      <div class="number">03</div>
+      <div class="photo-frame"><img src="images/stage3.jpg" alt="第三阶段照片"></div>
+      <section class="info-box">
+        <span class="tag">STAGE 03 / DARK ROSE</span>
+        <h2>名：得吃姐</h2>
+        <p class="nickname">外号：烟熏得王</p>
+        <div class="chips"><span>16</span><span>巴黎世家</span></div>
+        <button class="view-btn">View More <b>↗</b></button>
+        <p class="quote">恶人中自有恶人磨。</p>
+      </section>
+    </article>
+  </main>
+
+  <div class="modal" id="modal">
+    <div class="modal-card">
+      <button class="close-btn" id="closeBtn">×</button>
+      <p class="modal-tag" id="modalTag"></p>
+      <h3 id="modalTitle"></h3>
+      <div class="profile-grid" id="profileGrid"></div>
+      <div class="modal-line"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
